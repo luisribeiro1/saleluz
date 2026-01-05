@@ -1,0 +1,88 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css");
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body{
+   font-family: 'Inter', sans-serif;
+}
+header{
+   /* background-image: url(images/imagemCapa_3.png);
+   background-size: cover;
+   filter: brightness(80%); */
+   /* min-height: 650px; */
+   
+}
+.navbar-brand img{
+   width: 200px;
+}
+.navbar-brand,h2{
+   /* font-family: 'Domine', serif; */
+}
+h1,h3,h4{
+   /* font-family: 'Domine', serif;
+   font-family: 'Source Serif 4', serif; */
+}
+.fontesite{
+   font-family: 'Source Serif 4', serif;
+}
+.header-text{
+   padding-top: 150px;
+   padding-right: 500px;
+   
+}
+.header-text h1{
+   font-size: 4rem;
+}
+.tile{
+   width: 60%;
+   margin: 0 auto;
+   border-top: 1px solid #aaa;
+}
+.tile i{
+   border-left: 1px solid #aaa;
+   border-right: 1px solid #aaa;
+   /* border-radius: 20%; */
+   text-align: center;
+   margin: 0 auto;
+   display: block;
+   margin-top: -18px;
+   padding: 0px;
+   background-color: #fff;
+   width: 60px;
+
+}
+.paineis img,.adesivos img{ 
+   width: 100%;
+   border-radius: 10px;
+}
+
+
+.parallax {
+   background-image: url("../images/8.png");
+   min-height: 400px;
+   background-attachment: fixed;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   /* https://www.w3schools.com/howto/howto_css_parallax.asp */
+ }
+ .parallax2 {
+   background-image: url("images/capa2.png");
+   min-height: 400px;
+   background-attachment: fixed;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   /* https://www.w3schools.com/howto/howto_css_parallax.asp */
+ }
+
+ .custom-tooltip {
+   --bs-tooltip-bg: var(--bs-primary)!important;
+   --bs-tooltip-color: var(--bs-white)!important;
+ }
+
+ footer{
+   font-size: 1rem;
+ }
+ footer a{
+   color:#111;
+ }
